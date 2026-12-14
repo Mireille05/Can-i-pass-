@@ -1,0 +1,174 @@
+/*
+ * Can I Pass? design tokens for light and dark modes
+ */
+
+:root {
+  /* Core Brand Palette */
+  --color-highland-700: #1b473e;
+  --color-highland-600: #245b50;
+  --color-highland-500: #2f7063;
+  --color-highland-100: #e4ecea;
+  --color-highland-50: #f2f6f5;
+
+  --color-charcoal-950: #1c2220;
+  --color-charcoal-900: #252d2a;
+  --color-charcoal-800: #303a36;
+  --color-charcoal-700: #424f4a;
+  --color-charcoal-600: #55635d;
+
+  --color-limestone-200: #e5decb;
+  --color-limestone-100: #f5f1e8;
+  --color-limestone-50: #faf8f3;
+
+  --color-sage-500: #6f8a77;
+  --color-sage-400: #8ea695;
+  --color-sage-300: #a9bdae;
+  --color-sage-200: #cbd7ce;
+  --color-sage-100: #e6ede8;
+
+  --color-earth-amber: #e7a35b;
+  --color-earth-amber-dark: #7a4812;
+  --color-earth-amber-soft: #fdf4ea;
+
+  --color-terracotta: #c76d50;
+  --color-terracotta-hover: #b25c40;
+  --color-terracotta-dark: #7c3520;
+  --color-terracotta-soft: #faece7;
+
+  /* Light Mode Surfaces & Ink */
+  --color-bg-canvas: #f5f1e8;
+  --color-bg-surface: #ffffff;
+  --color-bg-subtle: #faf8f3;
+  --color-bg-muted: #ede7da;
+  --color-bg-hover: #e6ede8;
+
+  --color-text-primary: #1f2623;
+  --color-text-secondary: #303a36;
+  --color-text-muted: #55635d;
+  --color-text-accent: #245b50;
+  --color-text-inverse: #ffffff;
+  --color-text-inverse-muted: #d5dfd8;
+
+  --color-border-subtle: #e2e6e0;
+  --color-border-default: #c7d2ca;
+  --color-border-strong: #a9bdae;
+
+  /* Primary Action */
+  --color-action-primary: #245b50;
+  --color-action-primary-hover: #1b473e;
+  --color-action-primary-active: #14362f;
+  --color-action-primary-soft: #e4ecea;
+
+  /* Semantic Road Condition Tokens */
+  --color-status-passable-fg: #14532d;
+  --color-status-passable-bg: #ecfdf3;
+  --color-status-passable-border: #86efac;
+  --color-status-passable-solid: #1e7a46;
+
+  --color-status-caution-fg: #78350f;
+  --color-status-caution-bg: #fff8eb;
+  --color-status-caution-border: #f5c372;
+  --color-status-caution-solid: #c2781a;
+
+  --color-status-impassable-fg: #7f1d1d;
+  --color-status-impassable-bg: #fef2f2;
+  --color-status-impassable-border: #fca5a5;
+  --color-status-impassable-solid: #b91c1c;
+
+  --color-status-unknown-fg: #334155;
+  --color-status-unknown-bg: #f1f5f9;
+  --color-status-unknown-border: #cbd5e1;
+  --color-status-unknown-solid: #64748b;
+
+  /* Notice Info Token */
+  --color-status-info-fg: #1b473e;
+  --color-status-info-bg: #edf4f2;
+  --color-status-info-border: #a9bdae;
+
+  /* Typography */
+  --font-display: 'Organic Funk Display', 'Manrope', 'Inter', -apple-system,
+    BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-sans: 'Manrope', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI',
+    Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco,
+    Consolas, monospace;
+
+  /* Spacing Scale */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+
+  /* Radii */
+  --radius-xs: 2px;
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+
+  /* Borders & Restrained Elevation */
+  --border-width-thin: 1px;
+  --border-width-thick: 2px;
+
+  --shadow-xs: 0 1px 2px 0 rgb(48 58 54 / 0.05);
+  --shadow-sm: 0 1px 3px 0 rgb(48 58 54 / 0.08), 0 1px 2px -1px rgb(48 58 54 / 0.05);
+  --shadow-md: 0 4px 10px -2px rgb(48 58 54 / 0.1), 0 2px 4px -2px rgb(48 58 54 / 0.05);
+
+  /* Layout Dimensions */
+  --header-height-public: 4rem;
+  --header-height-ops: 3.5rem;
+  --sidebar-width-ops: 16.25rem;
+  --container-max: 82rem;
+}
+
+/* Dark Mode — Highland Green Charcoal Palette */
+:root[data-theme='dark'] {
+  --color-bg-canvas: #111815;
+  --color-bg-surface: #18221e;
+  --color-bg-subtle: #1f2b26;
+  --color-bg-muted: #26342e;
+  --color-bg-hover: #24352f;
+
+  --color-text-primary: #f2efe7;
+  --color-text-secondary: #d5dfd8;
+  --color-text-muted: #9eb3a5;
+  --color-text-accent: #66c4af;
+
+  --color-border-subtle: #2a3933;
+  --color-border-default: #374a42;
+  --color-border-strong: #4b6358;
+
+  --color-action-primary: #2e7667;
+  --color-action-primary-hover: #388b7a;
+  --color-action-primary-active: #245b50;
+  --color-action-primary-soft: #1a3730;
+
+  --color-status-passable-fg: #8ce0ae;
+  --color-status-passable-bg: #122d1e;
+  --color-status-passable-border: #296b46;
+
+  --color-status-caution-fg: #f7c779;
+  --color-status-caution-bg: #31220d;
+  --color-status-caution-border: #7d531b;
+
+  --color-status-impassable-fg: #fca5a5;
+  --color-status-impassable-bg: #341616;
+  --color-status-impassable-border: #822b2b;
+
+  --color-status-unknown-fg: #cbd5e1;
+  --color-status-unknown-bg: #1e262a;
+  --color-status-unknown-border: #475569;
+
+  --color-status-info-fg: #a7e3d4;
+  --color-status-info-bg: #172e28;
+  --color-status-info-border: #2e5d51;
+
+  --shadow-xs: 0 1px 2px 0 rgb(0 0 0 / 0.25);
+  --shadow-sm: 0 2px 6px 0 rgb(0 0 0 / 0.32);
+  --shadow-md: 0 6px 14px -2px rgb(0 0 0 / 0.42);
+}

@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+
+# Build output and caches
+dist/
+dist-ssr/
+*.tsbuildinfo
+.vite/
+coverage/
+
+# Environment files and secrets (keep the example)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Logs
+logs/
+*.log
+
+# Editor, OS and local tool files
+.vscode/
+.idea/
+.claude/settings.local.json
+*.local
+.DS_Store
+Thumbs.db
+Desktop.ini
